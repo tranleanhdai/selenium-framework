@@ -1,3 +1,3 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
-"Kiểm thử đăng nhập với username/password hợp lệ","1616","testLoginSuccess","Smoke Test Suite","2026-12-08","passed","2026-12-08","tests.LoginTest","Login and Cart Smoke Tests","tests.LoginTest","testLoginSuccess"
-"Kiểm thử thêm 1 sản phẩm vào giỏ hàng thành công","1092","testAddItemToCart","Smoke Test Suite","2026-12-08","passed","2026-12-08","tests.CartTest","Login and Cart Smoke Tests","tests.CartTest","testAddItemToCart"
+"Kiểm thử thêm 1 sản phẩm vào giỏ hàng thành công","1395","testAddItemToCart","Smoke Test Suite","2026-12-09","passed","2026-12-09","tests.CartTest","Login and Cart Smoke Tests","tests.CartTest","testAddItemToCart"
+"Kiểm thử đăng nhập với username/password hợp lệ","1581","testLoginSuccess","Smoke Test Suite","2026-12-09","passed","2026-12-09","tests.LoginTest","Login and Cart Smoke Tests","tests.LoginTest","testLoginSuccess"
